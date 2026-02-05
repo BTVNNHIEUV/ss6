@@ -97,9 +97,7 @@ Chọn (1-7):
                 break;
             case "6":
                 let branch = ["Sách Kỹ Năng", "Truyện Tranh"];
-                for (let i = 0; i < branch.length; i++) {
-                    libraries.push(branch[i]);
-                }
+                libraries = libraries.concat(branch);
                 console.log("Đã gộp kho sách thành công");
                 break;
             case "7":
@@ -110,3 +108,4 @@ Chọn (1-7):
         }
     } while (choice !== "7");
 }
+
